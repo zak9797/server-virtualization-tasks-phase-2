@@ -1,0 +1,1 @@
+2) How to assign specific CoS to a vNIC

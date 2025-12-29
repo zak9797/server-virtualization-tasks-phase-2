@@ -1,0 +1,1 @@
+5) Run show commands to check CRC errors

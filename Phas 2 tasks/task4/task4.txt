@@ -1,0 +1,19 @@
+4) Detect & resolve disjoint L2 issue
+
+A Disjoint Layer-2 (L2) condition happens when the VLANs assigned to a vNIC are split across
+different Fabric Interconnect uplinks, so no single uplink carries all the VLANs required by that vNIC.
+
+
+
+
+vNIC needs VLANs: 10 and 20
+
+
+FI uplink 1 → VLAN 10
+FI uplink 2 → VLAN 20
+
+
+FI uplink 1 → VLAN 10, 20
+
+
+Make VLANs the same on all uplinks in the same port-channel

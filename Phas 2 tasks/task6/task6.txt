@@ -1,0 +1,85 @@
+AMMAN-SV-A(nxos)# show fex detail
+FEX: 1 Description: FEX0001   state: Online
+  FEX version: 5.0(3)N2(4.23f) [Switch version: 5.0(3)N2(4.23f)]
+  FEX Interim version: 5.0(3)N2(4.23f)
+  Switch Interim version: 5.0(3)N2(4.23f)
+  Chassis Model: UCSB-5108-AC2,  Chassis Serial: FOX2011G363
+  Extender Serial: FLM2004E8RV
+  Extender Model: UCS-IOM-2204XP,  Part No: 73-14488-03
+  Card Id: 184, Mac Addr: 00:c8:8b:c7:08:88, Num Macs: 38
+  Module Sw Gen: 12594  [Switch Sw Gen: 21]
+  post level: complete
+ pinning-mode: static    Max-links: 1
+  Fabric port for control traffic: Eth1/2
+  FCoE Admin: false
+  FCoE Oper: true
+  FCoE FEX AA Configured: false
+  Fabric interface state:
+    Po1025 - Interface Up. State: Active
+    Eth1/1 - Interface Up. State: Active
+    Eth1/2 - Interface Up. State: Active
+  Fex Port        State  Fabric Port
+         Eth1/1/1  Down        None
+         Eth1/1/2  Down        None
+         Eth1/1/3  Down        None
+         Eth1/1/4  Down        None
+         Eth1/1/5    Up      Po1025
+         Eth1/1/6  Down        None
+         Eth1/1/7  Down        None
+         Eth1/1/8  Down        None
+         Eth1/1/9    Up      Po1025
+        Eth1/1/10    Up      Po1025
+        Eth1/1/11  Down        None
+        Eth1/1/12  Down        None
+        Eth1/1/13  Down        None
+        Eth1/1/14  Down        None
+        Eth1/1/15    Up      Po1025
+        Eth1/1/16  Down        None
+        Eth1/1/17    Up      Po1025
+Logs:
+10/10/2025 10:15:08.845403: Module register received
+10/10/2025 10:15:08.846752: Registration response sent
+10/10/2025 10:15:09.617788: Module Online Sequence
+10/10/2025 10:15:17.713093: Module Online
+
+FEX: 2 Description: FEX0002   state: Online
+  FEX version: 5.0(3)N2(4.23f) [Switch version: 5.0(3)N2(4.23f)]
+  FEX Interim version: 5.0(3)N2(4.23f)
+  Switch Interim version: 5.0(3)N2(4.23f)
+  Chassis Model: UCSB-5108-AC2,  Chassis Serial: FOX2128P3DM
+  Extender Serial: FCH21307KNY
+  Extender Model: UCS-IOM-2204XP,  Part No: 73-14488-03
+  Card Id: 184, Mac Addr: 70:70:8b:5c:90:66, Num Macs: 38
+  Module Sw Gen: 12594  [Switch Sw Gen: 21]
+  post level: complete
+ pinning-mode: static    Max-links: 1
+  Fabric port for control traffic: Eth1/3
+  FCoE Admin: false
+  FCoE Oper: true
+  FCoE FEX AA Configured: false
+  Fabric interface state:
+    Po1026 - Interface Up. State: Active
+    Eth1/3 - Interface Up. State: Active
+  Fex Port        State  Fabric Port
+         Eth2/1/1    Up      Po1026
+         Eth2/1/2    Up      Po1026
+         Eth2/1/3  Down        None
+         Eth2/1/4  Down        None
+         Eth2/1/5    Up      Po1026
+         Eth2/1/6  Down        None
+         Eth2/1/7  Down        None
+         Eth2/1/8  Down        None
+         Eth2/1/9  Down        None
+        Eth2/1/10  Down        None
+        Eth2/1/11  Down        None
+        Eth2/1/12  Down        None
+        Eth2/1/13  Down        None
+        Eth2/1/14  Down        None
+        Eth2/1/15  Down        None
+        Eth2/1/16  Down        None
+        Eth2/1/17    Up      Po1026
+Logs:
+10/10/2025 10:13:36.242232: Module register received
+10/10/2025 10:13:36.243881: Registration response sent
+10/10/2025 10:13:37.43512: Module Online Sequence
+10/10/2025 10:13:45.417079: Module Online
